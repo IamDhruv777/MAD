@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "371591406026",
+    "project_id": "gympal-b96c8",
+    "storage_bucket": "gympal-b96c8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:371591406026:android:2f9c704083b6383f83ef33",
+        "android_client_info": {
+          "package_name": "com.gympal.gympal"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBTjzT2rzFUbbY9WvJ06SrOZOmqZQEh9dg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
